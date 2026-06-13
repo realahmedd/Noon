@@ -1,0 +1,31 @@
+{
+  "name": "noon-educational-app",
+  "version": "1.0.0",
+  "description": "Noon Educational App - An educational platform for students, parents, and administrators",
+  "main": "noon-educational-app.jsx",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/realahmedd/Noon.git"
+  },
+  "keywords": [
+    "education",
+    "learning",
+    "students",
+    "analytics"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/realahmedd/Noon/issues"
+  },
+  "homepage": "https://github.com/realahmedd/Noon#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}
