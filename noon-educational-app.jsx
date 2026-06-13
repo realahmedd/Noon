@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 // ─── AUTH ENGINE ──────────────────────────────────────────────────────────────
 // Simple but solid: SHA-256 hashing, rate-limiting, session tokens, audit log
@@ -1721,6 +1722,7 @@ export default function App() {
         {user?.role === "student" && <StudentDashboard data={data} setData={setData}   user={user} onLogout={handleLogout} />}
         {user?.role === "parent"  && <ParentDashboard  data={data} setData={setData}   user={user} onLogout={handleLogout} />}
       </div>
+      <Analytics />
     </>
   );
 }
